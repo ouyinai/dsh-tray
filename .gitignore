@@ -1,0 +1,19 @@
+# Build output
+dist/
+*.exe
+*.dll
+*.pdb
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Config with personal data
+config.txt
+icon.ico

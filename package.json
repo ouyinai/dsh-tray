@@ -1,0 +1,36 @@
+{
+  "name": "dsh-tray",
+  "version": "1.0.0",
+  "description": "A simple system tray application for DeepSeek Harness (DSH)",
+  "main": "DSHTray.exe",
+  "scripts": {
+    "build": "build.bat",
+    "postinstall": "echo \"DSH Tray installed successfully!\""
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "tray",
+    "system-tray",
+    "windows",
+    "ai",
+    "assistant"
+  ],
+  "author": "ouyinai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouyinai/dsh-tray.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ouyinai/dsh-tray/issues"
+  },
+  "homepage": "https://github.com/ouyinai/dsh-tray#readme",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64",
+    "ia32"
+  ]
+}
